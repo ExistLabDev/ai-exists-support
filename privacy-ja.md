@@ -1,5 +1,5 @@
 ---
-title: MadoAI プライバシーポリシー
+title: AI.existsプライバシーポリシー
 ---
 
 
@@ -7,7 +7,7 @@ title: MadoAI プライバシーポリシー
 
 ## まとめ
 
-**MadoAI は、利用者に関する情報を一切集めません。**
+**AI.existsは、利用者に関する情報を一切集めません。**
 
 相棒の会話・声・動きは、お使いのスマートフォンや PC の中で作ります。
 入力した文も相棒の返事も設定も、開発者を含む誰にも送られません（あなたが自分で「報告」を送るときを除きます。下記「返事の報告」）。
@@ -95,4 +95,4 @@ GitHub Issues に書き込むには GitHub のアカウントが要り、**書�
 
 不明な点は、下記までご連絡ください。
 
-- GitHub Issues: https://github.com/madoai-app/madoai-support/issues
+- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues

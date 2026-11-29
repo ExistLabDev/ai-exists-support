@@ -1,5 +1,5 @@
 ---
-title: MadoAI Support
+title: AI.exists Support
 ---
 
 
@@ -7,7 +7,7 @@ An AI companion app that lives on your smartphone or PC.
 
 ## Contact
 
-- GitHub Issues: https://github.com/madoai-app/madoai-support/issues
+- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
 
 Please send bugs, requests and questions there. Japanese or English is fine.
 

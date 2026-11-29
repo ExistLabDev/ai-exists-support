@@ -1,3 +1,6 @@
-title: MadoAI
+title: AI.exists
+# Pages project site: pin the address so the CSS and the links follow the repository name
+url: https://existlabdev.github.io
+baseurl: /ai-exists-support
 description: スマートフォンや PC の中に住む、AI の相棒のアプリ
 theme: jekyll-theme-minimal

@@ -1,5 +1,5 @@
 ---
-title: MadoAI 利用規約
+title: AI.exists利用規約
 ---
 
 <!-- 規約の版: 2026-10-14。声の札の同意の記録（consent.json の termsVersion）にこの文字列が入る。
@@ -8,7 +8,7 @@ title: MadoAI 利用規約
 規約の版: 2026-10-14
 最終更新: 2026 年 10 月 14 日
 
-この規約は、MadoAI（以下「アプリ」）を使うときの約束です。
+この規約は、AI.exists（以下「アプリ」）を使うときの約束です。
 アプリを使う前に、お読みください。
 
 <a id="about"></a>
@@ -113,6 +113,6 @@ title: MadoAI 利用規約
 
 この規約についての質問は、下記へお寄せください。日本語で構いません。
 
-- GitHub Issues: https://github.com/madoai-app/madoai-support/issues
+- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
 
 GitHub Issues に書き込むには GitHub のアカウントが要り、**書き込んだ内容は公開されます。**

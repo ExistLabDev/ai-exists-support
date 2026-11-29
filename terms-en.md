@@ -1,5 +1,5 @@
 ---
-title: MadoAI Terms of Use
+title: AI.exists Terms of Use
 ---
 
 <!-- Terms version: 2026-10-14. This string goes into the consent record of a voice profile (termsVersion in consent.json).
@@ -8,7 +8,7 @@ title: MadoAI Terms of Use
 Terms version: 2026-10-14
 Last updated: 14 October 2026
 
-These terms are the agreement for using MadoAI (the "app").
+These terms are the agreement for using AI.exists (the "app").
 Please read them before you use the app.
 
 <a id="about"></a>
@@ -108,6 +108,6 @@ These terms are governed by the laws of Japan.
 
 Please send questions about these terms to:
 
-- GitHub Issues: https://github.com/madoai-app/madoai-support/issues
+- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
 
 Posting to GitHub Issues requires a GitHub account, and **what you post is public.**

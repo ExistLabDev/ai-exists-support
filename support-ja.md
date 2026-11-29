@@ -1,5 +1,5 @@
 ---
-title: MadoAI サポート
+title: AI.existsサポート
 ---
 
 
@@ -7,7 +7,7 @@ title: MadoAI サポート
 
 ## 連絡先
 
-- GitHub Issues: https://github.com/madoai-app/madoai-support/issues
+- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
 
 不具合・要望・使い方の質問は、上記へお寄せください。日本語で構いません。
 

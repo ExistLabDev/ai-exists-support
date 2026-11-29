@@ -1,5 +1,5 @@
 ---
-title: MadoAI Privacy Policy
+title: AI.exists Privacy Policy
 ---
 
 
@@ -7,7 +7,7 @@ Last updated: 13 October 2026
 
 ## Summary
 
-**MadoAI collects nothing about you.**
+**AI.exists collects nothing about you.**
 
 Your companion's conversation, voice and motion are made on your smartphone or PC.
 What you type, the companion's replies and your settings are not sent to anyone,
@@ -99,4 +99,4 @@ If this policy changes, the date at the top of this page will be updated.
 
 ## Contact
 
-- GitHub Issues: https://github.com/madoai-app/madoai-support/issues
+- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues

@@ -1,9 +1,12 @@
 ---
-title: MadoAI
+title: AI.exists
 ---
 
 スマートフォンや PC の中に住む、AI の相棒のアプリです。
 An AI companion app that lives on your smartphone or PC.
+
+AI.existsは、Exist Labが開発しています。
+AI.exists is developed by Exist Lab.
 
 ## 日本語
 
@@ -19,8 +22,8 @@ An AI companion app that lives on your smartphone or PC.
 
 ## お問い合わせ / Contact
 
-不具合・要望・質問は [Issues](https://github.com/madoai-app/madoai-support/issues) へ。
+不具合・要望・質問は [Issues](https://github.com/existlabdev/ai-exists-support/issues) へ。
 日本語で構いません。
 
 Please send bugs, requests and questions to
-[Issues](https://github.com/madoai-app/madoai-support/issues).
+[Issues](https://github.com/existlabdev/ai-exists-support/issues).
