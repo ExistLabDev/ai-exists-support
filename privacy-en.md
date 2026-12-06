@@ -3,46 +3,67 @@ title: AI.exists Privacy Policy
 ---
 
 
-Last updated: 13 October 2026
+Last updated: 6 December 2026
 
 ## Summary
 
-**AI.exists collects nothing about you.**
+**AI.exists does not collect information about you to the developer.**
 
-Your companion's conversation, voice and motion are made on your smartphone or PC.
-What you type, the companion's replies and your settings are not sent to anyone,
-including the developer (except when you choose to send a report; see "Reporting a reply" below). There is no account to create.
+The AI's conversation, voice and motion are made on your smartphone or PC.
+What you type, the AI's replies, the sound from your microphone, an imported voice, the AI's memory and your settings
+are not sent to anyone, including the developer
+(except when you choose to send a report, and the PC's "Web search"; see "Reporting a reply" and "Web search (PC)" below).
+There is no account to create.
 
-**The exceptions are Google Play and Steam, which deliver the app.** On a smartphone,
-the app receives its AI model files from Google Play. At that point Google's mechanism
-sends device information and the app version to Google (see "Smartphone" below).
-**The developer never receives any of it.**
+**Only four things send data off your device.** None of them reaches the developer.
 
-## What is not collected
+1. **Smartphone**: when the app receives its AI model files from Google Play, Google's mechanism
+   sends device information and the app version to Google (see "Smartphone" below).
+2. **PC**: when "Web search" is on (it is on by default), the app sends the words the AI looks up to Wikipedia (see "Web search (PC)" below).
+3. **Moving the AI between devices**: the app communicates only with your own device on the same Wi-Fi (see "Moving the AI between devices" below).
+4. **Reporting a reply**: when you press "開発者へ送る" (Send to developer), a GitHub Issues page opens in your browser (see "Reporting a reply" below).
 
-None of the following is collected, received, or stored:
+Google Play and Steam, which deliver the app, handle your data under their own terms.
+
+## What the developer does not collect
+
+The developer does not collect or receive any of the following:
 
 - Name, email address, phone number, or any contact details
 - Location
 - Device identifiers or advertising identifiers
 - Usage analytics or crash reports
-- What you type, or the companion's replies
-- Your voice (the app does not use the microphone)
+- What you type, or the AI's replies
+- The sound from your microphone, or an imported voice
 
 ## What stays on your device
 
-The app works with the following, and **none of it leaves your device** (except when you choose to send a report; see "Reporting a reply" below).
+The app works with the following, and **none of it leaves your device** (except when you choose to send a report, and the words the AI looks up in the PC's "Web search").
 
 | What | Where | Why |
 |---|---|---|
-| What you type and the companion's replies | Inside the app | To make a reply and show it on screen |
+| What you type and the AI's replies | Inside the app | To make a reply and show it on screen |
+| The AI's name, personality and memory | Smartphone: app storage / PC: the storage folder (see below) | So that the AI remembers its time with you |
+| An imported voice (voice data) and its consent record | Inside the app | To make the AI's voice sound closer to it, and to keep a record that you agreed to the import |
 | Settings | Smartphone: app storage / PC: the storage folder (see below) | To determine behaviour |
 | AI model files (language, voice, motion) | Smartphone: app storage / PC: the data folder placed with the app | To make replies, voice and motion on the device |
 
+## Microphone and camera
+
+- **Microphone**: it opens only while you have pressed the microphone button (it is off every time the app starts).
+  A component on the device turns the sound into text. The sound is not sent off the device.
+- **Camera** (smartphone only): it opens only to read the QR code on the other device's screen when you move the AI between devices.
+- **Watching the screen** (PC only): the window or rectangle you choose is shown to the AI on the device. The picture is not sent off the device.
+
 ## Smartphone (Android)
 
-The app **does not have the permission to connect to the internet (INTERNET).**
+The app **has the permission to connect to the internet (INTERNET).** It is there for moving the AI between devices.
+The app connects only to addresses inside your home network (for example, the same Wi-Fi) and refuses any other address.
+The app also blocks its screen from loading anything from outside sites.
 Conversation, voice and motion are all made on the device.
+
+The app also has these permissions: microphone and camera (above), notifications (to show a notice while the AI is running in the background),
+and keeping its periodic work after the device restarts.
 
 **The AI model files are received from Google Play after installation.**
 Google Play performs the download. The app asks for it, and receives its progress,
@@ -53,6 +74,10 @@ parties, and is deleted after a fixed retention period
 ([Google's description](https://developer.android.com/guide/playcore/asset-delivery)).
 For how Google handles data, see [Google's privacy policy](https://policies.google.com/privacy).
 
+**Android backup**: when backup is turned on for your device, only the settings
+(picture quality, volume, appearance, whether the AI talks to you first, and the like) are included in Android's backup
+(backup to your Google account, and transfer from device to device). The AI's name, personality, memory and voice are not included.
+
 ## PC (Windows)
 
 The PC version is distributed through Steam. Steam handles the download and updates,
@@ -62,36 +87,59 @@ and that handling is governed by
 - The AI that writes the replies runs as a separate program on the same PC. The app
   connects to it **only within the PC (127.0.0.1)**, and it cannot be reached from outside.
 - The app blocks outgoing connections (http, https, ws, wss) from its screen.
+  Only two things go out, both made by the app's main part: "Web search" (below) and moving the AI between devices (below).
 - Settings and other data are stored by default in a folder under `%APPDATA%`. You can
   change this in the "保存先" (storage location) section of the settings screen. A small file that
   remembers the storage location is also kept under `%APPDATA%`.
 
+## Web search (PC)
+
+The PC version lets the AI look up what it became curious about. You can turn it off with the "Web search" switch in the settings screen (it is on by default; the smartphone version does not have it).
+
+- **What is sent**: the words the AI wrote to look up, and the title of the article to read. The AI chooses the words from what it became curious about after a conversation,
+  so a topic of the conversation may show in them. Your name, email address and what you typed are not sent as they are.
+- **Where it is sent**: ja.wikipedia.org by default. The app does not send anything to a site that is not on the "sites allowed for search" list in the settings screen. You can change the list.
+- **What the destination receives**: your PC's IP address as the other end of the connection, and the app's name, version and support page URL (the User-Agent).
+  The destination handles them under the [Wikimedia Foundation Privacy Policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
+- **When it is off**: no search connection is made. The history of what was looked up can be seen and deleted in the settings screen.
+
+## Moving the AI between devices
+
+When you move the AI to another device, the two devices communicate directly on the same Wi-Fi (a PC uses TCP and, to find the other device again, a UDP broadcast; a smartphone uses TCP).
+The content of the connection is encrypted with a key made for that one connection. The app connects only to addresses inside your home network (for example, the same Wi-Fi) and to no others.
+What is moved never reaches the developer or any third party's device.
+For 24 hours after a move, an AI cache remains on the source device.
+
 ## The AI voice
 
-The companion's voice is synthetic speech generated by AI. The app's settings screen
+The AI's voice is synthetic speech generated by AI. The app's settings screen
 says so as well.
+If you import your own voice, or a voice whose owner has given you permission, it is handled as described in Article 5 of the [Terms of Use](terms-en.html).
+The imported voice and its consent record are stored only on your device, and you can delete them in the settings.
 
 ## Reporting a reply
 
 You can flag an inappropriate reply with "報告" (Report) next to it. The reply is marked and recorded on your device.
 Pressing "開発者へ送る" (Send to developer) opens a GitHub Issues page pre-filled with the report
 (app version, time, what you said just before, and the reply).
+What you said just before is included only when you spoke to the AI by typing.
 **Whether to send it is your choice.** The app never sends it by itself. You can review and edit the text in your browser before posting.
 Posting to GitHub Issues requires a GitHub account, and **what you post is public.**
 
 ## Sharing with third parties
 
-None. The app contains no third-party analytics, advertising, or SDKs, with the one
-exception of Google's mechanism for receiving the model files from Google Play,
-described above.
+The developer shares nothing with third parties. The app contains no third-party analytics, advertising, or SDKs.
+The only parties at the other end of a connection that leaves your device are the ones described above: Google Play (receiving the model files on a smartphone), Wikipedia (the PC's Web search) and GitHub (a report you send).
 
 ## Deleting your data
 
-- **Smartphone**: Deleting the app removes the settings and model files in app storage
+- **Smartphone**: Deleting the app removes the settings, the AI's memory and the model files in app storage
   from the device.
 - **PC**: The storage folder is outside the app's folder. To remove your data, delete that
   folder. The current storage location is shown in the "保存先" (storage location) section of the settings
   screen.
+- **An imported voice**: you can delete it in the app's settings. Deleting it also deletes its consent record.
+- **Web search history** (PC): you can delete it in the settings screen.
 
 ## Changes
 

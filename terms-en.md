@@ -99,10 +99,13 @@ When you use the app, you must not:
 10. **Modify or reverse-engineer the app to remove its safety mechanisms, such as the import confirmations and the consent record, or distribute an app with those mechanisms removed.**
 
 <a id="rights"></a>
-## Article 7. Voices and models included in the app
+## Article 7. Voices, models and software included in the app
 
-The conversation models, 3D models and voices included in the app are each licensed by their rights holders.
-You must not use a voice included in the app outside the app for other purposes.
+1. The conversation models, 3D models and voices included in the app are each licensed by their rights holders.
+2. The app includes software whose rights holders are not the developer. Installing the app may also install such software with it. That software is also licensed by each of its rights holders.
+3. You must use the conversation models, 3D models, voices and software included in the app in accordance with each license.
+4. You can read the full text of each license in the app's settings, under the license notices.
+5. You must not use a voice included in the app outside the app for other purposes.
 
 <a id="liability"></a>
 ## Article 8. Responsibility
