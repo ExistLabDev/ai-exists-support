@@ -2,11 +2,11 @@
 title: AI.exists Terms of Use
 ---
 
-<!-- Terms version: 2026-11-30. This string goes into the consent record of a voice profile (termsVersion in consent.json).
+<!-- Terms version: 2026-12-06. This string goes into the consent record of a voice profile (termsVersion in consent.json).
      The same full text is bundled in the app (the import screen opens the bundled text). -->
 
-Terms version: 2026-11-30
-Last updated: 30 November 2026
+Terms version: 2026-12-06
+Last updated: 6 December 2026
 
 These terms set out the conditions for using AI.exists (the "app").
 Please read them before you use the app.
@@ -104,7 +104,7 @@ When you use the app, you must not:
 1. The conversation models, 3D models and voices included in the app are each licensed by their rights holders.
 2. The app includes software whose rights holders are not the developer. Installing the app may also install such software with it. That software is also licensed by each of its rights holders.
 3. You must use the conversation models, 3D models, voices and software included in the app in accordance with each license.
-4. You can read the full text of each license in the app's settings, under the license notices.
+4. You can find the full text of each license, or where to read the full text, in the app's settings, under the license notices.
 5. You must not use a voice included in the app outside the app for other purposes.
 
 <a id="liability"></a>
