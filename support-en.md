@@ -30,13 +30,15 @@ If the download stops with a failure, tap **"もう一度"** (retry) on the wait
 
 Yes. Conversation, voice and motion are made on the device.
 
-The smartphone app has the permission to connect to the internet. It uses it for only two things:
-receiving the model files (through Google Play's connection), and moving the AI between devices
-(a connection with a device on the same Wi-Fi). The app refuses a move connection to any address
-that is not inside your home network.
+The smartphone app has the permission to connect to the internet. It uses it for only three things:
+receiving the model files (through Google Play's connection), moving the AI between devices
+(a connection with a device on the same Wi-Fi), and "Web search" (you can turn it off in the settings screen).
+The app refuses a move connection to any address that is not inside your home network, and a search
+connection to any site that is not on the "sites allowed for search" list.
 
 On a PC, conversation, voice and motion are made on the PC. The only connections that leave the PC are
 "Web search" (you can turn it off in the settings screen) and moving the AI between devices (same Wi-Fi only).
+Without an internet connection, the AI simply does not look things up; everything else works the same.
 See the [privacy policy](privacy-en.html) for details.
 
 ### Does the app use the microphone or the camera?
@@ -57,7 +59,7 @@ sound closer to it (an imported voice is not sent off your device; see Article 5
 There are two exceptions:
 
 - When you choose to send a report about an inappropriate reply, that report (the reply and what you said just before) is posted publicly to GitHub Issues.
-- On a PC, when "Web search" is on (it is on by default), the words the AI looks up are sent to Wikipedia.
+- When "Web search" is on (it is on by default; smartphone and PC), the words the AI looks up and the titles of the articles it reads are sent to Wikipedia.
   What you typed is not sent as it is.
 
 See the [privacy policy](privacy-en.html) for details.

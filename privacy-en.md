@@ -3,7 +3,7 @@ title: AI.exists Privacy Policy
 ---
 
 
-Last updated: 6 December 2026
+Last updated: 18 December 2026
 
 ## Summary
 
@@ -12,14 +12,14 @@ Last updated: 6 December 2026
 The AI's conversation, voice and motion are made on your smartphone or PC.
 What you type, the AI's replies, the sound from your microphone, an imported voice, the AI's memory and your settings
 are not sent to anyone, including the developer
-(except when you choose to send a report, and the PC's "Web search"; see "Reporting a reply" and "Web search (PC)" below).
+(except when you choose to send a report, and "Web search"; see "Reporting a reply" and "Web search" below).
 There is no account to create.
 
 **Only four things send data off your device.** None of them reaches the developer.
 
 1. **Smartphone**: when the app receives its AI model files from Google Play, Google's mechanism
    sends device information and the app version to Google (see "Smartphone" below).
-2. **PC**: when "Web search" is on (it is on by default), the app sends the words the AI looks up to Wikipedia (see "Web search (PC)" below).
+2. **Web search** (smartphone and PC): when "Web search" is on (it is on by default), the app sends the words the AI looks up and the titles of the articles it reads to Wikipedia (see "Web search" below).
 3. **Moving the AI between devices**: the app communicates only with your own device on the same Wi-Fi (see "Moving the AI between devices" below).
 4. **Reporting a reply**: when you press "開発者へ送る" (Send to developer), a GitHub Issues page opens in your browser (see "Reporting a reply" below).
 
@@ -38,7 +38,7 @@ The developer does not collect or receive any of the following:
 
 ## What stays on your device
 
-The app works with the following, and **none of it leaves your device** (except when you choose to send a report, and the words the AI looks up in the PC's "Web search").
+The app works with the following, and **none of it leaves your device** (except when you choose to send a report, and the words and article titles the AI looks up in "Web search").
 
 | What | Where | Why |
 |---|---|---|
@@ -57,9 +57,13 @@ The app works with the following, and **none of it leaves your device** (except 
 
 ## Smartphone (Android)
 
-The app **has the permission to connect to the internet (INTERNET).** It is there for moving the AI between devices.
-The app connects only to addresses inside your home network (for example, the same Wi-Fi) and refuses any other address.
-The app also blocks its screen from loading anything from outside sites.
+The app **has the permission to connect to the internet (INTERNET).** It is there for moving the AI between devices and for "Web search".
+
+- Moving the AI: the app connects only to addresses inside your home network (for example, the same Wi-Fi) and refuses a move connection to any other address.
+- Web search: the app connects only over an encrypted connection (https) to sites whose names match the "sites allowed for search" list in the settings screen,
+  and refuses a search connection to any other address (see "Web search" below).
+
+The app blocks its screen from loading anything from outside sites.
 Conversation, voice and motion are all made on the device.
 
 The app also has these permissions: microphone and camera (above), notifications (to show a notice while the AI is running in the background),
@@ -92,14 +96,15 @@ and that handling is governed by
   change this in the "保存先" (storage location) section of the settings screen. A small file that
   remembers the storage location is also kept under `%APPDATA%`.
 
-## Web search (PC)
+## Web search
 
-The PC version lets the AI look up what it became curious about. You can turn it off with the "Web search" switch in the settings screen (it is on by default; the smartphone version does not have it).
+The AI looks up what it became curious about (smartphone and PC). You can turn it off with the "Web search" switch in the settings screen (it is on by default).
+On a smartphone, the AI looks things up only while you are not talking with it, and stops reading when a conversation starts.
 
 - **What is sent**: the words the AI wrote to look up, and the title of the article to read. The AI chooses the words from what it became curious about after a conversation,
   so a topic of the conversation may show in them. Your name, email address and what you typed are not sent as they are.
-- **Where it is sent**: ja.wikipedia.org by default. The app does not send anything to a site that is not on the "sites allowed for search" list in the settings screen. You can change the list.
-- **What the destination receives**: your PC's IP address as the other end of the connection, and the app's name, version and support page URL (the User-Agent).
+- **Where it is sent**: by default, ja.wikipedia.org when the screen is in Japanese and en.wikipedia.org when it is in English. The app does not send anything to a site that is not on the "sites allowed for search" list in the settings screen. You can change the list.
+- **What the destination receives**: your smartphone's or PC's IP address as the other end of the connection, and the app's name, version and support page URL (the User-Agent).
   The destination handles them under the [Wikimedia Foundation Privacy Policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
 - **When it is off**: no search connection is made. The history of what was looked up can be seen and deleted in the settings screen.
 
@@ -129,7 +134,7 @@ Posting to GitHub Issues requires a GitHub account, and **what you post is publi
 ## Sharing with third parties
 
 The developer shares nothing with third parties. The app contains no third-party analytics, advertising, or SDKs.
-The only parties at the other end of a connection that leaves your device are the ones described above: Google Play (receiving the model files on a smartphone), Wikipedia (the PC's Web search) and GitHub (a report you send).
+The only parties at the other end of a connection that leaves your device are the ones described above: Google Play (receiving the model files on a smartphone), Wikipedia (Web search) and GitHub (a report you send).
 
 ## Deleting your data
 
@@ -139,7 +144,7 @@ The only parties at the other end of a connection that leaves your device are th
   folder. The current storage location is shown in the "保存先" (storage location) section of the settings
   screen.
 - **An imported voice**: you can delete it in the app's settings. Deleting it also deletes its consent record.
-- **Web search history** (PC): you can delete it in the settings screen.
+- **Web search history**: you can delete it in the settings screen.
 
 ## Changes
 
