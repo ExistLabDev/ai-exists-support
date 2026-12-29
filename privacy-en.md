@@ -3,31 +3,31 @@ title: AI.exists Privacy Policy
 ---
 
 
-Last updated: 18 December 2026
+Last updated: 30 December 2026
 
 ## Summary
 
-**AI.exists does not collect information about you to the developer.**
+**The AI.exists app does not send information about you to the developer.**
+The only thing that reaches the developer is email you send yourself (see "Contacting us by email" below).
 
 The AI's conversation, voice and motion are made on your smartphone or PC.
 What you type, the AI's replies, the sound from your microphone, an imported voice, the AI's memory and your settings
 are not sent to anyone, including the developer
-(except when you choose to send a report, and "Web search"; see "Reporting a reply" and "Web search" below).
+(except for "Web search"; see "Web search" below).
 There is no account to create.
 
-**Only four things send data off your device.** None of them reaches the developer.
+**The app sends data off your device in only three cases.** None of it reaches the developer.
 
 1. **Smartphone**: when the app receives its AI model files from Google Play, Google's mechanism
    sends device information and the app version to Google (see "Smartphone" below).
 2. **Web search** (smartphone and PC): when "Web search" is on (it is on by default), the app sends the words the AI looks up and the titles of the articles it reads to Wikipedia (see "Web search" below).
 3. **Moving the AI between devices**: the app communicates only with your own device on the same Wi-Fi (see "Moving the AI between devices" below).
-4. **Reporting a reply**: when you press "開発者へ送る" (Send to developer), a GitHub Issues page opens in your browser (see "Reporting a reply" below).
 
 Google Play and Steam, which deliver the app, handle your data under their own terms.
 
 ## What the developer does not collect
 
-The developer does not collect or receive any of the following:
+The app does not send any of the following to the developer (this does not cover what you write in an email yourself):
 
 - Name, email address, phone number, or any contact details
 - Location
@@ -38,7 +38,7 @@ The developer does not collect or receive any of the following:
 
 ## What stays on your device
 
-The app works with the following, and **none of it leaves your device** (except when you choose to send a report, and the words and article titles the AI looks up in "Web search").
+The app works with the following, and **none of it leaves your device** (except the words and article titles the AI looks up in "Web search").
 
 | What | Where | Why |
 |---|---|---|
@@ -122,19 +122,21 @@ says so as well.
 If you import your own voice, or a voice whose owner has given you permission, it is handled as described in Article 5 of the [Terms of Use](terms-en.html).
 The imported voice and its consent record are stored only on your device, and you can delete them in the settings.
 
-## Reporting a reply
+<a id="mail"></a>
+## Contacting us by email
 
-You can flag an inappropriate reply with "報告" (Report) next to it. The reply is marked and recorded on your device.
-Pressing "開発者へ送る" (Send to developer) opens a GitHub Issues page pre-filled with the report
-(app version, time, what you said just before, and the reply).
-What you said just before is included only when you spoke to the AI by typing.
-**Whether to send it is your choice.** The app never sends it by itself. You can review and edit the text in your browser before posting.
-Posting to GitHub Issues requires a GitHub account, and **what you post is public.**
+Email sent to [support@existlab.net](mailto:support@existlab.net) reaches the developer. It is not made public.
+
+- **What we receive**: your email address, the subject, the message and any files you attach.
+- **What it is used for**: only to answer you and to fix problems and things that are hard to use.
+- **Where it passes through**: Cloudflare forwards the email to the developer's inbox. Cloudflare keeps a record of the sender, the subject and whether it was forwarded for a limited time.
+- **How long it is kept**: the developer deletes it from the inbox one year after the matter is closed. To have it deleted sooner, email us from the same address.
 
 ## Sharing with third parties
 
-The developer shares nothing with third parties. The app contains no third-party analytics, advertising, or SDKs.
-The only parties at the other end of a connection that leaves your device are the ones described above: Google Play (receiving the model files on a smartphone), Wikipedia (Web search) and GitHub (a report you send).
+The developer shares nothing with third parties. The app contains no third-party analytics or advertising.
+The only parties at the other end of a connection that leaves your device are the ones described above: Google Play (receiving the model files on a smartphone) and Wikipedia (Web search).
+Email you send passes through Cloudflare, which forwards it, and the company that hosts the developer's inbox.
 
 ## Deleting your data
 
@@ -152,4 +154,4 @@ If this policy changes, the date at the top of this page will be updated.
 
 ## Contact
 
-- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
+- Email: [support@existlab.net](mailto:support@existlab.net)

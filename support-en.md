@@ -7,9 +7,10 @@ An AI app that lives on your smartphone or PC.
 
 ## Contact
 
-- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
+- Email: [support@existlab.net](mailto:support@existlab.net)
 
-Please send bugs, requests and questions there. Japanese or English is fine.
+Please send bugs, requests and questions there. Japanese or English is fine. What you send is not made public.
+See the [privacy policy](privacy-en.html#mail) for how your email is handled.
 
 ## Frequently asked questions
 
@@ -56,9 +57,8 @@ sound closer to it (an imported voice is not sent off your device; see Article 5
 ### Where does my conversation go?
 
 **Not off your device.** What you type and the AI's replies are handled only on your device.
-There are two exceptions:
+The exception is "Web search":
 
-- When you choose to send a report about an inappropriate reply, that report (the reply and what you said just before) is posted publicly to GitHub Issues.
 - When "Web search" is on (it is on by default; smartphone and PC), the words the AI looks up and the titles of the articles it reads are sent to Wikipedia.
   What you typed is not sent as it is.
 

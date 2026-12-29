@@ -22,8 +22,7 @@ AI.exists is developed by Exist Lab.
 
 ## お問い合わせ / Contact
 
-不具合・要望・質問は [Issues](https://github.com/existlabdev/ai-exists-support/issues) へ。
-日本語で構いません。
+不具合・要望・質問は、メールで[support@existlab.net](mailto:support@existlab.net)へお送りください。
 
-Please send bugs, requests and questions to
-[Issues](https://github.com/existlabdev/ai-exists-support/issues).
+Please email bugs, requests and questions to [support@existlab.net](mailto:support@existlab.net).
+Japanese or English is fine.

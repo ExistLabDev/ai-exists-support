@@ -131,6 +131,4 @@ These terms are governed by the laws of Japan.
 
 Please send questions about these terms to:
 
-- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
-
-Posting to GitHub Issues requires a GitHub account, and **what you post is public.**
+- Email: [support@existlab.net](mailto:support@existlab.net)

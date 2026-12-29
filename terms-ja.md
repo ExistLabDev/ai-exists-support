@@ -136,6 +136,4 @@ title: AI.exists利用規約
 
 この規約についての質問は、下記へお寄せください。日本語で構いません。
 
-- GitHub Issues: https://github.com/existlabdev/ai-exists-support/issues
-
-GitHub Issuesに書き込むにはGitHubのアカウントが必要で、**書き込んだ内容は公開されます。**
+- メール: [support@existlab.net](mailto:support@existlab.net)
